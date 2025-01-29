@@ -37,6 +37,8 @@ For any application to run in a particular device, there is a certain flow which
 
 * _We need an RTL (Hardware Description Language)_ which understands the instruction and implements it. Then, this is synthesized into a netlist containing logic gates.
 
+![image](https://github.com/user-attachments/assets/f9d82783-bfb1-4c0d-a28a-dccdf8175349)
+
 
 
 
