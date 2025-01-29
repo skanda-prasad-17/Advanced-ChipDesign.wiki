@@ -16,7 +16,7 @@ _This is how the connection looks like:_
 * **Pads -** All the _signals from the outside world to the chip pass in and out_ through special spots called pads.
 * **Core -** This is where all the digital logic (gates) is located
 * **Die -** The core and pads of a chip are part of the die, which is the basic manufacturing unit for semiconductor chips.
-![image](https://github.com/user-attachments/assets/29117eb7-f0e3-4714-b45d-d34fc0ee5c93)
+![image](https://github.com/user-attachments/assets/f62697da-3b49-4885-9567-4e047600c10f)
 
 * The foundry is where the semiconductor chips are manufactured. The foundry IP is the intellectual property that is used to make the chips. The foundry IP is specific to the foundry and requires a specific level of intelligence to be produced. The repeatable digital logic blocks are called macros.
 
