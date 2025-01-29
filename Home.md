@@ -39,6 +39,9 @@ For any application to run in a particular device, there is a certain flow which
 
 ![image](https://github.com/user-attachments/assets/f9d82783-bfb1-4c0d-a28a-dccdf8175349)
 
+![image](https://github.com/user-attachments/assets/1ee4bd75-da2f-48c4-9ee1-857d797a545b)
+
+
 
 
 
