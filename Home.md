@@ -35,6 +35,8 @@ For any application to run in a particular device, there is a certain flow which
 3. The output of the compiler is next given to the ASSEMBLER which converts those instructions to binary language. 
 4. Finally, this is given to the chip which does the specific functions based on the instructions given to it. 
 
+* _We need an RTL (Hardware Description Language)_ which understands the instruction and implements it. Then, this is synthesized into a netlist containing logic gates.
+
 
 
 
