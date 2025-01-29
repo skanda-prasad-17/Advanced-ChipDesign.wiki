@@ -10,7 +10,7 @@ _This is how the package looks like:_
 
 _This is how the connection looks like:_
 
-![image](https://github.com/user-attachments/assets/729baef7-6b32-4687-8a84-897e0034dbed)
+![image](https://github.com/user-attachments/assets/e4909fa5-6317-4a6e-8fa0-158b31ac3065)
 
 ### **Chip**
 * **Pads -** All the _signals from the outside world to the chip pass in and out_ through special spots called pads.
