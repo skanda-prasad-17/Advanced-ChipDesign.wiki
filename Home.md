@@ -6,7 +6,7 @@
 
 _This is how the package looks like:_
 
-![Screenshot (4)](https://github.com/user-attachments/assets/b298e3f1-4442-40ff-abe7-3e22e9d05696)
+![image](https://github.com/user-attachments/assets/4eadd30c-e50b-499a-a74a-25ac68ab53af)
 
 _This is how the connection looks like:_
 
