@@ -9,9 +9,12 @@ $Percentage = Flop Ratio * 100$
 
 Commands to do the following:
 
-`# Change directory to openlane flow directory`
-`cd Desktop/work/tools/openlane_working_dir/openlane`
+```bash
+# Change directory (cd) to openlane directory
+cd Desktop/work/tools/openlane_working_dir/openlane
 
-`# alias docker='docker run -it -v $(pwd):/openLANE_flow -v $PDK_ROOT:$PDK_ROOT -e PDK_ROOT=$PDK_ROOT -u $(id -u $USER):$(id -g $USER) efabless/openlane:v0.21'`
-`# Since we have aliased the long command to 'docker' we can invoke the OpenLANE flow docker sub-system by just running this command`
-`docker`
+# Docker will be used to create a container which contains all the necessary packages and dependencies that the OpenLane tools need
+docker
+
+On running the command, we can see this result
+![image](https://github.com/user-attachments/assets/8d71994a-b88c-42b0-a165-d66c103da738)
