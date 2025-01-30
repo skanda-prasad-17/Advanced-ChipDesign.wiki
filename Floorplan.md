@@ -29,7 +29,8 @@ _We will be removing all the wires and bring all the standard cells and flip flo
 
 ![image](https://github.com/user-attachments/assets/e18cd42e-2d18-4ffc-8cd7-117e8cb95a76)
 
-Considering the dimensions, the total area will be $4 sq units$
+Considering the dimensions, the total area will be 4 sq units
+
 
 
 
