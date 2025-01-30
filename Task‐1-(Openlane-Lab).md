@@ -2,7 +2,7 @@
 * Run "picorv32a" and generate the synthesis
 * Calculate the flop ratio
 
-$Flop Ratio  = Number of D Flip Flops / Total Number of Cells$
+$Flop Ratio  = Number of Flip Flops / Total Number of Cells$
  
 $Percentage = Flop Ratio * 100$
 
