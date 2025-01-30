@@ -24,7 +24,11 @@ In this step, we will calculate the length of the wires required to connect the 
  [IMAGE CREDITS - https://github.com/ojasvi-shah/Advanced-Physical-Design-Using-OpenLANE--Ojasvi-Shah/blob/main/DAY%202.md (Github Repository by Ojaswi Shah)]
 
 
- 
+***
+
+
+### **Inputs for Cell Design Flow**
+
 
  
 
