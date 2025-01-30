@@ -35,6 +35,14 @@ $660685 / 1000 = 660.685$
 
 $671405 / 1000 = 671.405$
 
+## **Reviewing floorplan using Magic Tool*
+After the command is written to open the floorplan in the Magic Tool, we can see the following screen: 
+
+![image](https://github.com/user-attachments/assets/30e5eef1-c31f-4ee1-b8c4-da0c66277348)
+
+
+
+
 
 
 
