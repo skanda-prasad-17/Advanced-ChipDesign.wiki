@@ -41,7 +41,7 @@ $Utilization$ $Factor =$ $Area$  $occupied$  $by$ $the$  $Netlist$ $/$ $Total$  
 
 In this case:
 
-$Utilization$ $Factor =$ 2*2  $sq$  $units$  $/$  2*2  $sq$  $units$
+$Utilization$ $Factor = $ $2 * 2$ $sq$ $units$ $/$ $2 * 2$ $sq$ $units$
 
 $=$ $4$ $/$ $4$
 
