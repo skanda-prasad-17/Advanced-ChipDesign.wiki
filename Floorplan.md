@@ -24,9 +24,14 @@ Let us assume the same area for Flip Flops also.
 ![image](https://github.com/user-attachments/assets/6acbb307-67ff-4f74-ab06-25e946f9df75)
 
 Now, considering the netlist and area - we can find out the total area occupied on a Silicon Wafer.
+
 _We will be removing all the wires and bring all the standard cells and flip flops together_
 
-![image](https://github.com/user-attachments/assets/23e07df7-98b5-4778-8981-80cae7fe4e13)
+![image](https://github.com/user-attachments/assets/e18cd42e-2d18-4ffc-8cd7-117e8cb95a76)
+
+Considering the dimensions, the total area will be $4 sq units$
+
+
 
 
 
