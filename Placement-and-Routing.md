@@ -1,4 +1,3 @@
-# **1. Binding the netlist with physical cells**
 Let us take a look at this circuit:
 
 ![image](https://github.com/user-attachments/assets/20e6a919-b448-4309-89e1-2f6ee4365555)
@@ -27,7 +26,42 @@ In this step, we will calculate the length of the wires required to connect the 
 ***
 
 
-### **Inputs for Cell Design Flow**
+## **Inputs for Cell Design Flow**
+Let us take a look at this circuit:
+
+![image](https://github.com/user-attachments/assets/c08efd0e-c470-4818-b18e-e6171a1b4de0)
+
+All the logic gates, flip flops, and buffers are known as the standard cells. These standard cells are sourced from the library i.e. they are defined in the library. There are different cells with different functionality, different sizes of the same cells and also different voltage of the same cells. 
+
+The cell design flow has got 3 major parts:
+1. Inputs
+2. Design Steps
+3. Output
+
+###**Inputs**
+
+![image](https://github.com/user-attachments/assets/df3ad3c9-b67a-4908-87b4-c9d9204a5875)
+
+* The inputs consist of the PDK files with the actual layout of the cell with its dimensions. 
+* These are provided by the foundry. If the specs do not match, the foundry won't be able to fabricate them. 
+* The DRC and LVS rules are certain rules describes in the description language in the form of codes. 
+* The SPICE model defines the thresh-hold voltage using the equation. They are also referred to as SIPCE model parameters. 
+* Libraries and user defined specifications refer to things such as cell height (spacing between power bar and ground bar), supply voltage, metal layers, pin locations, gate length etc.
+
+### **Design**
+Design involves three steps:
+1. Circuit Design
+Circuit design typically involves implementing the function model the PMOS and NMOS according to the library. 
+2. Layout design
+Implementing PMOS and NMOS onto the layout is the layout design process. Then, we must take out the PMOS and NMOS network graph out of it. Then we make a stick diagram based on the circuit connection. Next, we have to convert the stick diagram into a layout. 
+
+![image](https://github.com/user-attachments/assets/5729d6e7-9d5b-4567-9995-eac08c92c02e)
+
+3. Characterization
+
+The output of all the processes is the CDL (Circuit Description language)
+
+
 
 
  
