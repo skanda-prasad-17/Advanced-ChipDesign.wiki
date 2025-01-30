@@ -2,9 +2,9 @@
 * Run "picorv32a" and generate the synthesis
 * Calculate the flop ratio
 
-$Flop Ratio  = Number of Flip Flops / Total Number of Cells$
+$Flop$ $Ratio  =$ $Number$ $of$ $Flip$ $Flops$ $/$ $Total Number of Cells$
  
-$Percentage = Flop Ratio * 100$
+$Percentage =$ $Flop$ $Ratio * 100$
 
 Commands to do the following:
 1. _Run the picorv32a and do the synthesis_
