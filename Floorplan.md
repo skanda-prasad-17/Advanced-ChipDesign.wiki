@@ -60,4 +60,3 @@ _Wherever the Aspect Ratio is '1', it signifies that the chip is in a square sha
 
 
 
-
