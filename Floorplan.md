@@ -30,7 +30,11 @@ _We will be removing all the wires and bring all the standard cells and flip flo
 ![image](https://github.com/user-attachments/assets/e18cd42e-2d18-4ffc-8cd7-117e8cb95a76)
 
 Considering the dimensions, the total area will be 4 sq units
+This is how a Silicon Wafer looks like where we will be placing our logic:
+![image](https://github.com/user-attachments/assets/8b2ff6f1-cd4e-4c8c-b2ef-4b1da6d627e1)
 
+Each square consists of the core and die. The outer square is the die and the core in enclosed within the die. **Core**is the place where the circuit is built and it won't exceed the die. 
+Let us place the standard cells and flip flops inside the core. Let us assume that it fits perfectly in the core such that there is no more space left. **This is termed as 100% Utilization.**
 
 
 
