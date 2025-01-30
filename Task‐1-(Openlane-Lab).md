@@ -2,7 +2,7 @@
 * Run "picorv32a" and generate the synthesis
 * Calculate the flop ratio
 
-$Flop$ $Ratio  =$ $Number$ $of$ $Flip$ $Flops$ $/$ $Total Number of Cells$
+$Flop$ $Ratio  =$ $Number$ $of$ $Flip$ $Flops$ $/$ $Total$ $Number$ $of$ $Cells$
  
 $Percentage =$ $Flop$ $Ratio * 100$
 
@@ -40,9 +40,9 @@ The number of flip flops and total number of cells are found in this output of s
 
 From the image above, the values are:
 
-$D Flip Flops = 1613$
+$Flip$ $Flops =$ $1613$
 
-$Total Number of Cells = 18036$
+$Total$ $Number$ $of$ $Cells =$ $18036$
 
 $1613/18036 = 0.0894322466178754$
 
