@@ -40,6 +40,7 @@ The number of flip flops and total number of cells are found in this output of s
 ![image](https://github.com/user-attachments/assets/f722a8a4-a33a-4412-a652-3be04cfbd2d0)
 
 From the image above, the values are:
+
 $D Flip Flops = 1613$
 
 $Total Number of Cells = 18036$
@@ -47,6 +48,7 @@ $Total Number of Cells = 18036$
 $1613/18036 = 0.0894322466178754$
 
 $Percentage = 0.0894322466178754*100$
+
 $= 8.943224661787536%$
 
 
