@@ -158,5 +158,13 @@ The placement of pins is random and specific to the chip and its design. Next, w
 Now, the floor planning is ready for placement and routing step. 
 
 
+***
 
 
+### **Input for Cell design Flow**
+
+Let us consider this circuit:
+
+![image](https://github.com/user-attachments/assets/c08efd0e-c470-4818-b18e-e6171a1b4de0)
+
+This is the logically routed synthesis. The logic gates, flip flops and buffer are called the standard cells. The standard cells are a part of the **Library** i.e. they are defined in the library. 
