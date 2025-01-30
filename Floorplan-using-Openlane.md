@@ -42,6 +42,9 @@ After the command is written to open the floorplan in the Magic Tool, we can see
 
 ![image](https://github.com/user-attachments/assets/a355ee70-5379-4d4f-a1d9-aba19fb46a4c)
 
+![image](https://github.com/user-attachments/assets/e4a708bc-04ac-416f-a983-b0c00c4e152f)
+
+
 
 
 
