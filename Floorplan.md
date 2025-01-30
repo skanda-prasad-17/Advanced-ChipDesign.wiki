@@ -37,7 +37,7 @@ This is how a Silicon Wafer looks like where we will be placing our logic:
 Each square consists of the core and die. The outer square is the die and the core in enclosed within the die. **Core** is the place where the circuit is built and it won't exceed the die. 
 Let us place the standard cells and flip flops inside the core. Let us assume that it fits perfectly in the core such that there is no more space left. **This is termed as 100% Utilization.**
 
-$Utilization Factor = Area  occupied  by the  Netlist / Total  Area  of  the  core$
+$Utilization$ $Factor =$ $Area$  $occupied$  $by$ $the$  $Netlist$ $/$ $Total$  $Area$  $of$  $the$  $core$
 
 
 
