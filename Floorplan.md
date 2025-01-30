@@ -121,8 +121,18 @@ To define the location of pre placed cells:
 
 ![image](https://github.com/user-attachments/assets/4aa9edb8-a077-48cb-b322-418df36a39ff)
 
+* **Decoupling Capacitors** - When the output of any gate switches from logic 0 to logic 1, there is an amount of certain electricity to be passed to the output. Thus, there are capacitors placed which gets charged when the logic changes from 0 to 1. So, the charged capacitor represents logic 1. The sufficient electricity will be passed from the input from the power source. 
+* When the logic changes from 1 to 0, the capacitor gets discharged.
+* But in the real world, there is a change in how this works. The electricity from the power source goes to the logic through physical wires. But these physical wires show natural resistance to the electricity and there is a drop in the voltage. 
+* The **NOISE MARGIN SUMMARY** defines bumps as regions where we can guarantee the switch of logic. 
 
+![image](https://github.com/user-attachments/assets/c9d81fe4-a09c-4710-8446-8ed385b0b868)
 
+* The first bump is the zone where the logic will be 1 under the any circumstances.
+* The second bump is a gray area where we cannot guarantee the change of logic i.e. it can change either to 0 or 1.
+* Here is where the **decoupling capacitor** plays a huge role. It is charged with the same amount of voltage as the power source and is placed near the circuit. Whenever there is a switching activity in the circuit, the decoupling capacitor gives out the electricity. Since it is placed near the circuit, there is no major drop in the voltage. 
+
+ 
 
 
 
