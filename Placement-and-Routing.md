@@ -38,7 +38,7 @@ The cell design flow has got 3 major parts:
 2. Design Steps
 3. Output
 
-###**Inputs**
+### **Inputs**
 
 ![image](https://github.com/user-attachments/assets/df3ad3c9-b67a-4908-87b4-c9d9204a5875)
 
