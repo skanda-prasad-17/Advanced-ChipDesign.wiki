@@ -38,6 +38,11 @@ Each square consists of the core and die. The outer square is the die and the co
 Let us place the standard cells and flip flops inside the core. Let us assume that it fits perfectly in the core such that there is no more space left. **This is termed as 100% Utilization.**
 
 $Utilization$ $Factor =$ $Area$  $occupied$  $by$ $the$  $Netlist$ $/$ $Total$  $Area$  $of$  $the$  $core$
+In this case:
+$Utilization$ $Factor =$ $2*2$ $sq$ $units$ $/$ $2*2$ $sq$ $units$
+$=$ $4$ $/$ $4$
+$=$ $1$
+
 
 
 
