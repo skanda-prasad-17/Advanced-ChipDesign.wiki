@@ -1,0 +1,33 @@
+# **Width and Height of Core and Die**
+
+* Let us consider a basic netlist with two flip flops and a combinational logic between them:
+![image](https://github.com/user-attachments/assets/e6383530-719d-4ae6-a188-87cc9c09504a)
+
+Here, there are:
+* Two flip flops (FF) - the Launch Flop and the Capture Flop
+* A1, O1 - Standard Cells (AND, OR, INVERTER)
+* _Note - A "netlist" describes the connectivity of an electronic design_
+
+When we refer to the width and height - **we refer to the dimensions of the logic gates**which in this case is the AND gate, OR gate and the two flip flops. 
+
+![Screenshot (5)](https://github.com/user-attachments/assets/a323b7f7-8fd9-40bf-9c65-ffb15792a97c)
+
+_Note - In this case, we will only consider the dimensions of the standard cells and not the wires._
+Let us assume the dimensions of the standard cells:
+* Let the height and width be 1 unit each
+* thus, the area will be 1 sq unit
+
+![image](https://github.com/user-attachments/assets/70e4e4f1-f2ba-47c4-a75e-48b2098b4670)
+
+Let us assume the same area for Flip Flops also.
+
+![image](https://github.com/user-attachments/assets/6acbb307-67ff-4f74-ab06-25e946f9df75)
+
+Now, considering the netlist and area - we can find out the total area occupied on a Silicon Wafer.
+_We will be removing all the wires and bring all the standard cells and flip flops together_
+
+![image](https://github.com/user-attachments/assets/23e07df7-98b5-4778-8981-80cae7fe4e13)
+
+
+
+
