@@ -10,7 +10,32 @@ It is not necessary to specify each variable. It can be set along with the proce
 
 ![image](https://github.com/user-attachments/assets/e36acc05-edbc-4e01-bf99-59fe47be6127)
 
-Here, we can see the default parameters for various switches such as Metal, IO configuration etc
+Here, we can see the default parameters for various switches such as Metal, IO configuration etc.
+There are priorities for the values to be set in the variables:
+1. First will be sky130 file
+2. The next priority will be given to config.tcl
+3. The last priority will be given to README.md file
+
+Now, let us run the floor plan using `run_floorplan` command:
+
+![image](https://github.com/user-attachments/assets/c6aebeea-67cc-4296-84f9-751f5d1bac59)
+
+In Openlane, it is important to note that the vertical and horizontal metals are set one more than what we specify. For example, if the vertical metal is specified as 3, then it will be 4.
+
+ 
+![image](https://github.com/user-attachments/assets/90954a99-30b1-44c9-96c4-eb48e7b7effa)
+
+In the image above, the DIEAREA consists of the area of the Die in the chip. The values given are in database units. _1 Micron = 1000 database units._
+$Database$ $Units$ $/$ $1000 =$ $Dimensions of the chip$
+
+In this case:
+$660685 / 1000 = 660.685$
+$671405 / 1000 = 671.405$
+
+
+
+
+
 
 
 
