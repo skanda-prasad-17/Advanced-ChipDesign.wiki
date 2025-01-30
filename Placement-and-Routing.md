@@ -7,7 +7,17 @@ Here, we can see the gates with special shapes which defines its function. But t
 
 ![image](https://github.com/user-attachments/assets/fd209f28-dbde-4630-9f0c-11b5f27ba3ab)
 
-If we put together all the gates as shown in the image above, it becomes the **Library.** The Library consists all the details related to the gates such as delays, width and height of each cell, required conditions etc. The library also has other options for the dimensions of the cells. It might be bigger size & less delay, a smaller size etc.
+If we put together all the gates as shown in the image above, it becomes the **Library.** The Library consists all the details related to the gates such as delays, width and height of each cell, required conditions etc. The library also has other options for the dimensions of the cells with the same functionality and lesser resistance. 
+
+Once the gates have been given the specific dimensions, the next step is to place the netlist in the floorplan:
+
+![image](https://github.com/user-attachments/assets/cf305476-3579-4d59-8b24-0527c6afce62)
+
+There are a few things to notice regarding the above image:
+* Considering the IO pins of all FF1 and FF2  flip flops, the positions of them on the chip is decided.
+* The design should be in such a way that maximum delay must be tried to reduce. In the case Blue and Green Flip Flops and logic, the delay has been reduced to its best with the prevailing conditions (pre-placed cells, IO pins of all the four flip flops)
+
+ 
 
  
 
