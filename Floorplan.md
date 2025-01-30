@@ -136,7 +136,14 @@ These decoupling capacitors are placed near the pre placed cells:
 
 ![image](https://github.com/user-attachments/assets/e748d830-244b-4845-babb-2cb60ad97935)
 
- 
+### **Need of multiple power supply (power mesh)***
+* Let us take an instance of 16 bit bus in a circuit. There are lots of switching happening together at the same time. Let us imagine that some pins switch from logic 1 to logic 0 causing a discharge from the capacitors. We can observe a voltage bump in the noise margin.
+* At the same time, let us consider that some pins switch from logic 0 to logic 1 and there an increased demand for electricity. We can observe a voltage droop in the noise margin.
+* To solve this issue, we need multiple power supplies with both ports - Vcc and Gnd. Thus, we form a power mesh. The circuit will tap the electricity for any switching from the nearest power source.  
+
+![image](https://github.com/user-attachments/assets/5d6f245c-0358-40f7-94a0-7588ac73fb04)
+
+
 
 
 
