@@ -115,6 +115,14 @@ Then, we will separate the black boxes to form two different IP's
 * These IP's or blocks are placed in the cell even before automated placement and routing. Hence, they are called as _pre placed cells._
 * The automated placement and routing won't be able to change the pre placed cells and will only fix the position of other logic cells onto the chip.
 
+To define the location of pre placed cells:
+* We must have a design background where the the location of input and output pins are defined. 
+* It also depends on where the major communication takes place within the cells. If it majorly input pins, they are placed close to the input pins and if output - they are placed near the output pins.
+
+![image](https://github.com/user-attachments/assets/4aa9edb8-a077-48cb-b322-418df36a39ff)
+
+
+
 
 
 
