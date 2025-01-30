@@ -55,6 +55,24 @@ In this case, the aspect ratio is 1.
 
 _Wherever the Aspect Ratio is '1', it signifies that the chip is in a square shape. If it is other than 1, it signifies that it is in rectangle shape._
 
+Let us consider another example:
+* Let the dimensions of the core be 4*4
+
+![image](https://github.com/user-attachments/assets/cffedbad-ce81-4519-ac40-b5abcc7e1ad6)
+
+* Let the dimensions of the netlist be 2*2
+
+![image](https://github.com/user-attachments/assets/bef15a61-0f20-49c3-bd62-3e4cfc8b43b1)
+
+Let us calculate the Utilization factor and the Aspect Ratio
+
+![image](https://github.com/user-attachments/assets/67d19f0a-31b4-4151-8599-03d678a42b3a)
+
+$Utilization$ $Factor =$ $2 * 2$ $Sq$ $units$ $/$ $4 * 4$ $Sq$ $units$
+
+= $4$ $Sq$ $units$ $/$ $16$ $Sq$ $units$
+
+= $0.25$
 
 
 
