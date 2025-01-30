@@ -1,4 +1,4 @@
-# Introduction to parts of the chip, open source EDA, Open Lane
+# Introduction to parts of the chip, RTL to GDSII Flow, open source EDA, Open Lane and 
 
 **Package :** The "chip" we see on a circuit board is actually a __PACKAGE_ that protects the real chip inside_. This package has tiny wires that connect to the real chip (using _WIRE BOUND_), allowing it to communicate with the rest of the circuit. The packages have different versions and specifications.
    
