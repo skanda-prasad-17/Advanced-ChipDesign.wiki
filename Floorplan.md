@@ -110,8 +110,10 @@ Then, we will separate the black boxes to form two different IP's
 
 ![image](https://github.com/user-attachments/assets/3596e0a9-d8b7-48d6-8571-03ce1dd364e4)
 
-
-
+* The advantage of doing this is that we can use the same module to implement various functions. The module is only placed once and the functions it can do will be many. Some popular examples of these are the **memory, clock gating, comparator etc.** 
+* Arrangement of these IP's is called as _**Floor Planning**_
+* These IP's or blocks are placed in the cell even before automated placement and routing. Hence, they are called as _pre placed cells._
+* The automated placement and routing won't be able to change the pre placed cells and will only fix the position of other logic cells onto the chip.
 
 
 
