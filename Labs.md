@@ -15,6 +15,7 @@ cd Desktop/work/tools/openlane_working_dir/openlane
 
 # Docker will be used to create a container which contains all the necessary packages and dependencies that the OpenLane tools need
 docker
+```
 
 On running the command, we can see this result
 ![image](https://github.com/user-attachments/assets/8d71994a-b88c-42b0-a165-d66c103da738)
