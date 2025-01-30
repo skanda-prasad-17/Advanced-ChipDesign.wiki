@@ -132,6 +132,10 @@ To define the location of pre placed cells:
 * The second bump is a gray area where we cannot guarantee the change of logic i.e. it can change either to 0 or 1.
 * Here is where the **decoupling capacitor** plays a huge role. It is charged with the same amount of voltage as the power source and is placed near the circuit. Whenever there is a switching activity in the circuit, the decoupling capacitor gives out the electricity. Since it is placed near the circuit, there is no major drop in the voltage. 
 
+These decoupling capacitors are placed near the pre placed cells:
+
+![image](https://github.com/user-attachments/assets/e748d830-244b-4845-babb-2cb60ad97935)
+
  
 
 
