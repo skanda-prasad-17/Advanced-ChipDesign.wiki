@@ -1,12 +1,16 @@
-If we go to the following directory, we can see the variables required in running the floorplan in Openlane:
+# **Running Floorplan in Openlane**
+As we saw in the previous section of floorplan theory, there are certain elements such as the dimensions of core, die etc. to be set in the Openlane tool. 
 
-`cd Desktop/work/tools/openlane_working_dir/openlane/configuration`
+To see all the variables, change the directory to "configuration" by the code - `cd Desktop/work/tools/openlane_working_dir/openlane/configuration`
+Then, open all the files using the command `ls -ltr`. Then, open the `README.md` file by the command `less README.md`. Here, you will be able to see all the variables:
 
-After changing the directory, we can look at the variables by running `ls -ltr` command:
+![image](https://github.com/user-attachments/assets/93602bf2-7da3-4e00-9e7c-e69853c622d7)
 
-![image](https://github.com/user-attachments/assets/6c0adc08-b670-482f-a807-225eec716f53)
+It is not necessary to specify each variable. It can be set along with the process as the entire system is process driven.
 
-We can see various parameters such as Utilization, Aspect Ratio etc. There is no compulsion to set the values of all the variables. We can set values for any required variable along the flow.
+![image](https://github.com/user-attachments/assets/e36acc05-edbc-4e01-bf99-59fe47be6127)
 
-Let us run the floorplan with the default settings in Openlane using the command `run_floorplan`:
+Here, we can see the default parameters for various switches such as Metal, IO configuration etc
+
+
 
