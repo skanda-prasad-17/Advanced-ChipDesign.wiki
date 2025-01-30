@@ -17,6 +17,13 @@ There are a few things to notice regarding the above image:
 * Considering the IO pins of all FF1 and FF2  flip flops, the positions of them on the chip is decided.
 * The design should be in such a way that maximum delay must be tried to reduce. In the case Blue and Green Flip Flops and logic, the delay has been reduced to its best with the prevailing conditions (pre-placed cells, IO pins of all the four flip flops)
 
+### **Placement Optimization:**
+In this step, we will calculate the length of the wires required to connect the different parts of the circuit. If the wires are too long, the signal may weaken and become distorted. To prevent this, we will install repeaters along the wire. Repeaters are devices that amplify the signal and restore it to its original strength. Calculating all those, the circuit can be placed as :
+
+![image](https://github.com/user-attachments/assets/59d4b168-b10a-4956-b351-9b25ff92ad5f)
+ [IMAGE CREDITS - https://github.com/ojasvi-shah/Advanced-Physical-Design-Using-OpenLANE--Ojasvi-Shah/blob/main/DAY%202.md (Github Repository by Ojaswi Shah)]
+
+
  
 
  
