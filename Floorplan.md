@@ -40,7 +40,9 @@ Let us place the standard cells and flip flops inside the core. Let us assume th
 $Utilization$ $Factor =$ $Area$  $occupied$  $by$ $the$  $Netlist$ $/$ $Total$  $Area$  $of$  $the$  $core$
 In this case:
 $Utilization$ $Factor =$ $2*2$ $sq$ $units$ $/$ $2*2$ $sq$ $units$
+
 $=$ $4$ $/$ $4$
+
 $=$ $1$
 
 
