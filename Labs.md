@@ -36,5 +36,9 @@ run_synthesis
 On running all these commands, we can see the following result:
 ![image](https://github.com/user-attachments/assets/10e3d800-2cb0-4074-bfc1-3743029585af)
 
+The number of flip flops and total number of cells are found in this output of synthesis:
+![image](https://github.com/user-attachments/assets/f722a8a4-a33a-4412-a652-3be04cfbd2d0)
+
+
 
 
