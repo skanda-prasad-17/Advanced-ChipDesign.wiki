@@ -1,4 +1,4 @@
-# **Task 1:**
+# **Task 1**
 * Run "picorv32a" and generate the synthesis
 * Calculate the flop ratio
 
