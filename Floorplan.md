@@ -50,7 +50,9 @@ $=$ $1$
 If the Utilization is 100%, we cannot add anything more. But in practical situations, 100% utilization is not practiced. Industry standards are around 50% - 60%. 
 
 $Aspect$ $Ratio =$ $Height$ $/$ $Width$
+
 In this case, the aspect ratio is 1.
+
 _Wherever the Aspect Ratio is '1', it signifies that the chip is in a square shape. If it is other than 1, it signifies that it is in rectangle shape._
 
 
