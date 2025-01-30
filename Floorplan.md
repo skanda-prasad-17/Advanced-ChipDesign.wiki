@@ -74,6 +74,45 @@ $Utilization$ $Factor =$ $2 * 2$ $Sq$ $units$ $/$ $4 * 4$ $Sq$ $units$
 
 = $0.25$
 
+This tells us that only 25% of the total area of the core has been utilized to place the netlist. Rest 75% can be utilized for other purposes such as to place other cells or for routing.
+ 
+$Aspect$ $Ratio =$ $4$ $/$ $4$
+
+= 1
+
+
+***
+
+
+# **Defining location of the Pre-Placed cells**
+
+Let us consider an example of a combinational logic:
+
+![image](https://github.com/user-attachments/assets/dddd6d4a-a970-4bda-9449-ccc33e7d01ff)
+
+Let us take the logic and separate it into two parts:
+
+![image](https://github.com/user-attachments/assets/b3a009bb-2c6e-4560-be89-b9aecab686cb)
+
+As we separate them, they become into two blocks:
+
+![image](https://github.com/user-attachments/assets/54be7228-d8f4-4e6f-ad81-1cd3602ef086)
+
+Let us extend the IO (Input Output) pins:
+
+![image](https://github.com/user-attachments/assets/fbfc7371-4959-4ee1-a37a-6840b703718a)
+
+Then, let us make them into two different modules i.e. black boxing them
+
+![image](https://github.com/user-attachments/assets/c1254892-91f5-4305-ae20-0595dbecc6e9)
+
+Then, we will separate the black boxes to form two different IP's
+
+![image](https://github.com/user-attachments/assets/3596e0a9-d8b7-48d6-8571-03ce1dd364e4)
+
+
+
+
 
 
 
