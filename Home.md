@@ -44,6 +44,21 @@ _This is how the netlist looks like:_
 ![image](https://github.com/user-attachments/assets/1ee4bd75-da2f-48c4-9ee1-857d797a545b)
 
 
+***
+## **SoC Design Using OpenLANE**
+_SoC(System-on-a-Chip) is a complete processing system contained in one package which has multiple processing parts_
+_ASIC(Application Specific Integrated Circuits) combine several circuits into one chip. It is a SoC design._
+
+For digital ASIC design, there are 3 essential components required:
+1. RTL(Register Transfer Language) IP's
+2. EDA Tools used for electronic design information
+3. PDK - Process Design Kits
+
+### **PDK (Process Design Kits)**
+During earlier times, the design of an IC was tightly integrated with manufacturing processes available within each company i.e. there was no standard way of designing the chip. This was only until Lynn Conway and Carver Mead envisioned to separate design from technology. They created a structures design methodology based on the λ-based design rules and published the first VLSI book "Introduction to VLSI System" which started the VLSI education.
+This methodology resulted in _**Pure Play Fabs**_ and _**Fabless**_ design companies. **The PDK became the interface between FAB and the designers.**
+
+
 
 
 
