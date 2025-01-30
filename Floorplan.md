@@ -143,7 +143,19 @@ These decoupling capacitors are placed near the pre placed cells:
 
 ![image](https://github.com/user-attachments/assets/5d6f245c-0358-40f7-94a0-7588ac73fb04)
 
+Now, let us take up this example:
 
+![image](https://github.com/user-attachments/assets/b7825161-f3d8-4da5-8015-0b30768a8587)
+
+We will be placing the cells nearest to their input pins which will result in:
+
+![image](https://github.com/user-attachments/assets/2f8f4f1b-a65e-480a-b06f-54dcdbb3cd09)
+
+The placement of pins is random and specific to the chip and its design. Next, we must ensure that the automatic placement tool doesn't alter or place any cells in the location of the pins.
+
+![image](https://github.com/user-attachments/assets/e138b75c-961b-479a-916c-51e9a55dc3ca)
+
+Now, the floor planning is ready for placement and routing step. 
 
 
 
