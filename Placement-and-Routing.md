@@ -81,14 +81,14 @@ In this section, we discuss the meaning and interpretation of the various **.lib
 
 **Propagation delay** is determined using the formula:  
 
-$Propagation$ $Delay =$ $time(out\_x\_thr) - time(in\_x\_thr)$
+Propagation Delay = time(out\_x\_thr) - time(in\_x\_thr)
 
 
 A negative propagation delay can lead to unexpected behavior, as it would mean the output is produced before the input. Therefore, selecting appropriate threshold values is crucial. Typically, the **delay threshold** is set at **50%**, while the **slew rate threshold** falls within the **20%-80%** range.  
 
 **Transition time** is computed as:  
 
-$Transition$ $Time =$ $time(slew\_high\_x\_thr) - time(slew\_low\_x\_thr)$
+Transition Time = time(slew\_high\_x\_thr) - time(slew\_low\_x\_thr)
 
 
 The output of all the processes is the CDL (Circuit Description language).  
