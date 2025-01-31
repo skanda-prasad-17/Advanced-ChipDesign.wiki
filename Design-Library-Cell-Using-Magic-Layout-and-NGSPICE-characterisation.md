@@ -63,4 +63,16 @@ Let us compare the grapgh of two instances where:
 - The stability of a CMOS circuit is primarily influenced by two critical parameters: the switching threshold and propagation delay.  
 - The switching threshold is the voltage level at which the input and output voltages are equal, with both PMOS and NMOS transistors operating in the saturation region. At this point, both transistors are simultaneously conducting, increasing the likelihood of leakage current as a direct path is formed between VDD and GND. This effect can lead to short-circuit conditions.
 
+![image](https://github.com/user-attachments/assets/206f1aec-da92-4fc1-b7ee-8f50b293587f)
+
+[IMAGE CREDITS - Github Repository by Ojaswi Shah]
+
+A DC transfer analysis is used to determine \( V_m \). The voltage is swept from 0V to 2.5V in 0.05V increments during the simulation.
+
+![image](https://github.com/user-attachments/assets/f1761760-def4-4a77-b1c7-bff89d942e14)
+
+
+
+
+
 
