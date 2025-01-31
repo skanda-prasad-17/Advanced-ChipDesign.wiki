@@ -128,7 +128,8 @@ To define the location of pre placed cells:
 
 ![image](https://github.com/user-attachments/assets/c9d81fe4-a09c-4710-8446-8ed385b0b868)
 
-* The first bump is the zone where the logic will be 1 under the any circumstances.
+* The first bump is the zone where the logic will be 0 under any circumstance.
+* The third bump is the area where the logic will be 1 under any circumstance.
 * The second bump is a gray area where we cannot guarantee the change of logic i.e. it can change either to 0 or 1.
 * Here is where the **decoupling capacitor** plays a huge role. It is charged with the same amount of voltage as the power source and is placed near the circuit. Whenever there is a switching activity in the circuit, the decoupling capacitor gives out the electricity. Since it is placed near the circuit, there is no major drop in the voltage. 
 
