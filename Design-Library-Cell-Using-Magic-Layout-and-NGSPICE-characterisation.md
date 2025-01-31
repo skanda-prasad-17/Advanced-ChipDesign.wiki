@@ -31,5 +31,35 @@ The syntax of the SPICEdeck netlist PMOS and NMOS:
 
 All the components are described on the basis of the nodes. 
 
+### CMOS Inverter Simulation Using SPICE  
+
+The simulation process begins with the `.op` analysis, where the input voltage \( V_{in} \) is varied incrementally from 0V to 2.5V in steps of 0.05V. The technology-specific parameters for the 0.25µm NMOS and PMOS transistors are defined in the `tsmc_025um_model.mod` file.
+
+![image](https://github.com/user-attachments/assets/8dbde76a-9113-4780-8cfa-e4258301a315)
+  
+
+To carry out the simulation, follow these steps:  
+
+1. **Launch the NGSPICE simulator.**  
+2. **Load the circuit description** using the `source` command.  
+3. **Run the simulation** by executing the `run` command.  
+4. **Set the plotting environment** with `setplot`, which allows selecting different simulation outputs based on the available data.  
+5. **List available nodes** by using the `display` command.  
+6. **Plot the desired waveforms** by entering `plot out vs in`, which will generate a graphical representation of the output versus the input.
+
+![image](https://github.com/user-attachments/assets/3a848f90-30a3-48fe-a33b-374f2e38548d)
+
+###Switching Threshhold VM
+Let us compare the grapgh of two instances where:
+* SPICE waveform for the first instance: Wn = Wp = $0.375$ u and $Wn/Ln=Wp/Lp=1.5$
+* SPICE waveform for the second instance: Wn = $0.375$ u; Wp = $0.9375$ u and $Wn/Ln= 1.5$ & $Wp/Lp=3.75$
+
+![image](https://github.com/user-attachments/assets/fcc7b581-d86f-4f70-a4b1-2fd05812c3b1)
+
+**Key Observations:**  
+
+- The resulting graphs exhibit similar patterns, reinforcing the reliability and consistency of CMOS technology.  
+- The stability of a CMOS circuit is primarily influenced by two critical parameters: the switching threshold and propagation delay.  
+- The switching threshold is the voltage level at which the input and output voltages are equal, with both PMOS and NMOS transistors operating in the saturation region. At this point, both transistors are simultaneously conducting, increasing the likelihood of leakage current as a direct path is formed between VDD and GND. This effect can lead to short-circuit conditions.
 
 
