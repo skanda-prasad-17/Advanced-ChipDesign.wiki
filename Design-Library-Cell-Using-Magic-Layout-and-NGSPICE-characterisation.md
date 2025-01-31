@@ -17,5 +17,17 @@ The next step involves defining and labeling the different circuit nodes.
 
 ![image](https://github.com/user-attachments/assets/0bba0f09-e6d2-40fb-81d2-5236e38222ae)
 
-[IMAGE CREADITS - Github Repository by Ojasvi Shah]
+[IMAGE CREDITS - Github Repository by Ojasvi Shah]
+
+The syntax of the SPICEdeck netlist PMOS and NMOS:
+* Component name
+* Drain 
+* Gate
+* Source 
+* Substrate 
+* Transistor type 
+* W (width) 
+* L (length) 
+All the components are described on the basis of the nodes. 
+
 
