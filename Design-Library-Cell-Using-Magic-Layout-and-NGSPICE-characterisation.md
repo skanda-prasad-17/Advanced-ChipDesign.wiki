@@ -50,6 +50,7 @@ To carry out the simulation, follow these steps:
 ![image](https://github.com/user-attachments/assets/3a848f90-30a3-48fe-a33b-374f2e38548d)
 
 ###Switching Threshhold VM
+
 Let us compare the grapgh of two instances where:
 * SPICE waveform for the first instance: Wn = Wp = $0.375$ u and $Wn/Ln=Wp/Lp=1.5$
 * SPICE waveform for the second instance: Wn = $0.375$ u; Wp = $0.9375$ u and $Wn/Ln= 1.5$ & $Wp/Lp=3.75$
