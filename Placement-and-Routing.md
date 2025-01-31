@@ -71,6 +71,19 @@ Implementing PMOS and NMOS onto the layout is the layout design process. Then, w
 
 These steps are fed into the characterization tool, **GUNA**, using a configuration file. The tool then generates timing, noise, and power models, which are output in the form of **.lib** files.
 
+![image](https://github.com/user-attachments/assets/a921dc5c-c9b1-4039-9c1f-1787c9f14796)
+
+Here, the red line is output of first inverter and blue is output of second inverter.
+
+![image](https://github.com/user-attachments/assets/4b811ceb-a6b4-4577-8de2-44711b84f47b)
+[IMAGE CREADIT - Github Repository by Ojaswi Shah]
+
+![image](https://github.com/user-attachments/assets/49fef30a-d39b-4eba-b372-b4c549531b84)
+[IMAGE CREADIT - Github Repository by Ojaswi Shah]
+
+![image](https://github.com/user-attachments/assets/8cf52788-5a98-4ff9-9676-3134260097e6)
+[IMAGE CREADIT - Github Repository by Ojaswi Shah]
+
 ### General Timing Characterization Parameters  
 
 **Timing Threshold Definitions:**  
