@@ -58,7 +58,18 @@ Implementing PMOS and NMOS onto the layout is the layout design process. Then, w
 ![image](https://github.com/user-attachments/assets/5729d6e7-9d5b-4567-9995-eac08c92c02e)
 
 3. Characterization
-The output of this process is Timings, Noise, power, .libs and function. 
+### Steps of Characterization Flow:  
+
+1. **Parsing SPICE Module Files** – The characterization process begins with reading the SPICE module files.  
+2. **Processing Extracted Netlist** – The netlist extracted by SPICE is then analyzed.  
+3. **Identifying Buffer Behavior** – The software identifies and understands the behavior of buffers.  
+4. **Interpreting Subcircuits** – Subcircuits within the design are recognized and processed.  
+5. **Connecting Required Power Sources** – Necessary power sources are attached to the circuit.  
+6. **Applying Input Stimuli** – Appropriate input signals are applied for characterization.  
+7. **Adding Output Capacitance** – The required output capacitance is provided.  
+8. **Including Simulation Commands** – Essential simulation commands are incorporated.  
+
+These steps are fed into the characterization tool, **GUNA**, using a configuration file. The tool then generates timing, noise, and power models, which are output in the form of **.lib** files.
 
 The output of all the processes is the CDL (Circuit Description language).  
 
