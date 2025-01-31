@@ -28,6 +28,8 @@ The syntax of the SPICEdeck netlist PMOS and NMOS:
 * Transistor type 
 * W (width) 
 * L (length) 
+
 All the components are described on the basis of the nodes. 
+
 
 
