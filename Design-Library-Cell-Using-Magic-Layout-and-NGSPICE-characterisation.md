@@ -71,8 +71,7 @@ A DC transfer analysis is used to determine \( V_m \). The voltage is swept from
 
 ![image](https://github.com/user-attachments/assets/f1761760-def4-4a77-b1c7-bff89d942e14)
 
-
-
+![image](https://github.com/user-attachments/assets/30b17c09-d64d-4928-9e60-f8c9f71f16d6)
 
 
 
