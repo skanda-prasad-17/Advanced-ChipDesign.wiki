@@ -103,6 +103,8 @@ A negative propagation delay can lead to unexpected behavior, as it would mean t
 
 _Transition Time = time(slew\_high\_x\_thr) - time(slew\_low\_x\_thr)_
 
+![image](https://github.com/user-attachments/assets/607a0e95-ca3a-4ff8-96f0-9211f3fa8e28)
+
 
 The output of all the processes is the CDL (Circuit Description language).  
 
