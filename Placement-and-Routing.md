@@ -58,7 +58,7 @@ Implementing PMOS and NMOS onto the layout is the layout design process. Then, w
 ![image](https://github.com/user-attachments/assets/5729d6e7-9d5b-4567-9995-eac08c92c02e)
 
 3. Characterization
-### Steps of Characterization Flow:  
+**Steps of Characterization Flow:**  
 
 1. **Parsing SPICE Module Files** – The characterization process begins with reading the SPICE module files.  
 2. **Processing Extracted Netlist** – The netlist extracted by SPICE is then analyzed.  
