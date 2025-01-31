@@ -48,16 +48,16 @@ The cell design flow has got 3 major parts:
 * The SPICE model defines the thresh-hold voltage using the equation. They are also referred to as SIPCE model parameters. 
 * Libraries and user defined specifications refer to things such as cell height (spacing between power bar and ground bar), supply voltage, metal layers, pin locations, gate length etc.
 
-### **Design**
+## **Design**
 Design involves three steps:
-1. Circuit Design
+### 1. Circuit Design
 Circuit design typically involves implementing the function model the PMOS and NMOS according to the library. 
-2. Layout design
+### 2. Layout design
 Implementing PMOS and NMOS onto the layout is the layout design process. Then, we must take out the PMOS and NMOS network graph out of it. Then we make a stick diagram based on the circuit connection. Next, we have to convert the stick diagram into a layout. After this, we have a cell width and cell height with all the specs. Output of the Layout will be the GDSII, LEF and extracted SIPCE netlist.
 
 ![image](https://github.com/user-attachments/assets/5729d6e7-9d5b-4567-9995-eac08c92c02e)
 
-3. Characterization
+### 3. Characterization
 **Steps of Characterization Flow:**  
 
 1. **Parsing SPICE Module Files** – The characterization process begins with reading the SPICE module files.  
