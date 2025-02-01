@@ -90,33 +90,69 @@ This is how the custom inverter layout will look in the Magic tool:
 
 ***
 
+### **CMOS Layout and Fabrication Process**  
 
-### **Introduction to CMOS Layout and Fabrication Process**  
+The **CMOS fabrication process** follows a **16-mask** methodology. The steps involved are detailed below:  
 
-The 16-mask CMOS fabrication process involves multiple steps, starting with the creation of active regions and progressing through well formation.  
+### **Step 1: Defining Active Regions**  
+Fabrication begins with the selection of a **substrate**, which serves as the foundation for the entire circuit. **P-type silicon** is the most commonly used substrate, typically having a lower doping concentration compared to the wells.  
 
-#### **Step 1: Selecting the Substrate**  
-The fabrication begins by choosing a suitable substrate, which serves as the foundation for the entire design. The most commonly used substrate is P-doped silicon, which is typically less doped than the wells that will be formed later.  
+To create **isolated active regions** for transistors, the following steps are carried out:  
+- **Silicon dioxide (SiO₂)** is grown to a thickness of **40 nm**.  
+- **Silicon nitride (Si₃N₄)** is deposited, forming an **80 nm protective layer**.  
+- A **photoresist layer** is applied across the surface.  
+- **Mask-1** is added on top of the photoresist to shield the areas meant to remain intact.  
+- **UV light exposure** selectively removes unprotected regions.  
+- The **photoresist and mask layers** are stripped away.  
+- The wafer is **placed in a furnace** to facilitate further **oxide growth** in exposed areas.  
+- The **Si₃N₄ layer is etched away** using hot **phosphoric acid**, leaving only the **P-substrate and SiO₂** layers intact.  
 
-#### **Step 2: Defining Active Regions**  
-To establish the transistor regions, isolation between different pockets must be ensured. This is achieved through the following process:  
+### **Step 2: Formation of N-Well and P-Well**  
+To define the **N-well (for PMOS) and P-well (for NMOS)**, the following steps take place:  
+- A **photoresist layer** is applied, marking areas to be protected.  
+- **Mask-2** is used to protect the **N-well**, allowing the **P-well** to be created.  
+- **Mask-3** is used to shield the **P-well** while forming the **N-well**.  
+- The exposed areas undergo **UV light exposure** to remove unwanted layers.  
+- The wafer is then placed in a **furnace**, where **boron (B) diffusion** forms the **P-well**, and **phosphorus (P) diffusion** forms the **N-well**. This process is known as the **Twin-Tub Process**.  
 
-1. Grow a **40nm Silicon Dioxide** layer.  
-2. Deposit an **80nm Silicon Nitride** layer.  
-3. Apply a **photoresist layer** on top.  
-4. Place **Mask-1** over the photoresist, ensuring it covers areas that should remain intact, thereby protecting the active transistor regions.  
-5. Expose the structure to **UV light**, which removes unprotected photoresist.  
-6. Strip away the **mask-1 and photoresist layers** from the surface.  
-7. Heat the chip in a furnace to facilitate oxide growth in the exposed regions.  
-8. Remove the **Silicon Nitride (Si₃N₄) layer** using hot phosphoric acid, leaving behind only the P-substrate and SiO₂.  
+### **Step 3: Gate Formation**  
+- A **photoresist layer** is applied, and **Mask-4** is deposited to define gate regions.  
+- **UV light is used to remove** the unprotected photoresist.  
+- To **control the threshold voltage**, low-energy **boron is implanted** into the **P-well** using **Mask-4**, and **phosphorus/arsenic is implanted** into the **N-well** using **Mask-5**.  
+- The **oxide layer, which may be damaged during implantation, is repaired** by first removing any excess SiO₂ using **hydrofluoric acid** and then regrowing a high-quality **oxide layer** over the P-substrate.  
+- A **polysilicon film** is deposited, followed by the application of **Mask-6**. Using **photolithographic etching**, the **polysilicon is patterned** to form the **gate electrode**.  
+- Finally, the **mask is removed**, completing the **gate terminal formation**.  
 
-#### **Step 3: Forming N-Well and P-Well Regions**  
-The next stage involves creating N-well and P-well regions for PMOS and NMOS transistors, respectively:  
+### **Step 4: Lightly Doped Drain (LDD) Formation**  
+To counteract **hot electron effects** and **short-channel effects**, lightly doped drain structures (LDD) are introduced:  
+- **Mask-7** defines **lightly doped N-type regions** in NMOS transistors.  
+- **Mask-8** defines **lightly doped P-type regions** in PMOS transistors.  
+- **Heavily doped impurities (N+ for NMOS and P+ for PMOS) are introduced** to define the actual source and drain terminals.  
+- The lightly doped regions serve as buffers, ensuring **proper spacing** between the source and drain, preventing **hot carrier injection** and mitigating **short-channel effects**.  
+- **Silicon dioxide (SiO₂) is deposited** to shield these lightly doped regions, and **spacers are created** using **plasma anisotropic etching**.  
 
-1. Deposit a fresh **photoresist layer** to define the well regions.  
-2. Apply **Mask-2** to shield the N-well (PMOS region) while the P-well (NMOS region) is formed.  
-3. Similarly, use **Mask-3** to protect the P-well while creating the N-well.  
-4. Expose the wafer to **UV light**, which removes photoresist from the unprotected areas.  
-5. Place the chip in a furnace, allowing **boron (B)** to diffuse into the P-well and **phosphorus (P)** to diffuse into the N-well. This step, known as the **Twintub process**, ensures proper well formation.  
+### **Step 5: Source and Drain Formation**  
+To avoid **channeling effects**, where ions penetrate too deeply into the substrate:  
+- A **thin screen oxide** is introduced to **control implantation depth**.  
+- **Mask-9** facilitates **N+ implantation** for NMOS transistors.  
+- **Mask-10** enables **P+ implantation** for PMOS transistors.  
+- The **sidewall spacers help retain N-/P- characteristics** while implanting the heavily doped N+/P+ regions.  
+- A **high-temperature annealing process** is carried out to activate the dopants and ensure proper junction formation.  
 
-This sequence of steps lays the foundation for CMOS fabrication, ensuring precise transistor isolation and well formation necessary for circuit operation.
+### **Step 6: Local Interconnect Formation**  
+Local interconnects are essential as they **define electrical characteristics** and form the **only accessible connections** for the user. The following steps are performed:  
+- The **thin screen oxide is removed**, exposing the **source, drain, and gate terminals** for contact formation.  
+- **Titanium (Ti) is deposited** due to its **low resistivity**, ensuring efficient electrical conductivity.  
+- **Titanium disilicide (Ti₂Si₂)** is used to establish local interconnections.  
+- **Mask-11** is employed to refine these connections, and **Titanium Nitride (TiN) is selectively etched** via **RCA cleaning**, defining the first-level contacts.  
+
+### **Step 7: Higher-Level Metalization**  
+This stage involves forming metal layers for interconnects:  
+- The surface of the wafer, which has become uneven due to the previous steps, is **coated with a layer of Silicon Dioxide (SiO₂)**, which is doped with either **phosphorus (Phosphosilicate Glass - PSG)** or **boron (Borophosphosilicate Glass - BPSG)**. **Boron reduces the temperature** required for the process.  
+- To ensure a smooth surface, **Chemical Mechanical Polishing (CMP)** is employed to **planarize the wafer**.  
+- Contact holes are created using **photolithography**, after which:  
+  - **Mask-12** is applied for defining the **first-level contact holes**.  
+  - **Mask-13** is used for **depositing the first aluminum contact layer**, which connects to the contact holes.  
+  - **Mask-14** defines the **second-level contact holes**.  
+  - **Mask-15** is used for the **second aluminum contact layer**, establishing interconnects between different layers.  
+  - **Mask-16** is applied to finalize connections with the **topmost metal layer**, completing the **fabrication process**.  
