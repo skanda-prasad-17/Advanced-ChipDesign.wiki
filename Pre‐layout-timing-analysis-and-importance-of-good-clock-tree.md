@@ -49,4 +49,23 @@ To characterize each standard cell, **timing and power parameters** are derived 
 ![image](https://github.com/user-attachments/assets/37af607e-b605-43cd-a7fe-f684c275c504)
 
 
+***
+
+### Understanding Clock Gating and Clock Tree Timing  
+
+The **image above illustrates the impact of the enable pin** on **clock propagation**. In the case of an **AND gate**, the clock signal (**CLK**) is transmitted to output **Y** **only when the enable pin is set to 1**. Conversely, in an **OR gate**, the clock signal propagates to **Y** **only when the enable pin is 0**. If the enable pin is **1 in an OR gate**, the clock does not propagate, preventing **short-circuit power consumption**. This technique, which reduces **switching power consumption** in **clock tree design**, is known as **Clock Gating**.  
+
+However, a key question arises—**how can this method be applied?** To understand this, consider the following **clock tree structure**.  
+
+Examining the structure, we observe that **buffers at different levels** have **varying capacitive loads and buffer sizes**. However, as long as **buffers on the same level** share **identical sizes and loads**, the **total delay in each clock path remains constant**, ensuring that the **clock skew remains zero**. In reality, input transitions and output capacitive loads may vary across different levels, leading to **delay differences**.  
+
+To analyze the timing characteristics of each cell, **delay tables** within the **.lef files** are referenced. Among various factors affecting delay, **output slew** is the most significant, as it depends on **load capacitance** and **input slew**. The input slew itself is influenced by the **previous stage buffer’s output capacitance and transition delay table**.  
+
+Observing **level 2**, we notice that both buffers have **identical delay values** because their transition times, load capacitances, and buffer sizes are the same. Consequently, the **clock skew remains zero**. However, when these parameters differ, the **skew becomes negative**, potentially leading to **timing violations**. While small variations may not be critical in minor designs, they become **significant in large-scale circuits** with **millions of cells**. If the proper **clock tree synthesis (CTS) guidelines** are not followed, **timing issues** may arise.  
+
+**Clock Tree Synthesis (CTS)** is the **process of designing a clock distribution network** that aims to **minimize skew** and **ensure synchronous circuit operation**.  
+
+- **Skew** refers to the **difference in clock arrival times** at different points in the circuit.  
+- **Slew rate** represents the **rate of change of the clock signal's voltage over time**.  
+- **Latency** is the **overall delay experienced by the clock signal** as it propagates through the circuit.
 
