@@ -16,3 +16,12 @@ Track details are stored in the `tracks.info` file, which can be found in the fo
 Before and after modifying grid values, these track details play a crucial role in defining the routing structure.
 
 ![image](https://github.com/user-attachments/assets/1a24b2de-d364-4c72-983f-818db9eb0bea)
+
+### Converting Magic Layout to Standard Cell LEF  
+
+The **Library Exchange Format (LEF)** file contains crucial details about the standard cell library utilized in the design. It provides comprehensive information regarding the geometric structures, dimensions, metal layers, and other physical attributes of individual cells or macros within the library.  
+
+To generate a LEF file from the `.mag` file, first, save the `.mag` file with a different name. This can be done by executing the **lef write** command in the **tkcon** terminal. Running this command will create a new LEF file with the specified filename.
+
+![image](https://github.com/user-attachments/assets/92196ca3-a22d-4b7a-926d-73a71dd7b037)
+
