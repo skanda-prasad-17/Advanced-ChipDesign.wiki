@@ -80,13 +80,4 @@ TritonRoute is an **open-source detailed router** used in **VLSI design**. It in
 ### **MILP-Based Optimization (Mixed Integer Linear Programming)**  
 - The goal is to **minimize routing cost** while maintaining **efficient connectivity**.  
 - The algorithm determines the **optimal path** between two **Access Point Clusters (APCs)**.  
-- A **minimum spanning tree** is generated based on **cost evaluation**, ensuring the **most efficient routing solution** is selected.  
-
----
-
-## **Key Takeaways**  
-
-**Routing determines the best path** to connect components, with Lee’s Algorithm being a popular method for **maze-based routing**.  
-**Design Rule Check (DRC) ensures manufacturability**, enforcing constraints like **minimum spacing, width, and via rules**.  
-**VLSI Routing is divided into two key stages**: **Global Routing (framework setup) and Detailed Routing (final optimization & DRC compliance)**.  
-**TritonRoute follows a structured routing methodology**, utilizing **pre-processed guides, preferred routing directions, and MILP-based optimization**.  
+- A **minimum spanning tree** is generated based on **cost evaluation**, ensuring the **most efficient routing solution** is selected.    
