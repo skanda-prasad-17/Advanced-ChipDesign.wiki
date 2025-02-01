@@ -215,21 +215,30 @@ Here’s a rephrased version of your content with varied sentence structure whil
 
 ---
 
-### **Lab Steps to Execute OpenSTA with Correct Timing Libraries and CTS Assignment**  
+### **Timing Analysis with Ideal Clocks Using OpenSTA**  
 
-TritonCTS is designed to optimize based on a single corner, whereas the previously included libraries used for timing analysis consider both minimum and maximum corners. This approach is not entirely accurate, so it is necessary to exit OpenROAD and re-enter, ensuring that timing analysis is conducted only for the typical corner.  
+#### **Setup Timing Analysis and Understanding Flip-Flop Setup Time**  
 
-**Note:** During CTS construction, buffers are inserted to meet skew requirements. These buffers are selected from the **CTS_CLK_BUFFER_LIST**, which can be adjusted as needed.  
+Before constructing the clock tree, an **ideal clock** is assumed for performing timing analysis, allowing us to examine key timing parameters. The same process will later be carried out using real clocks. The given specifications include a **clock frequency (F) of 1 GHz** and a **clock period (T) of 1 ns**.  
 
-When TritonCTS generates the clock tree, it attempts to use each buffer specified in **$::env(CTS_CLK_BUFFER_LIST)** in ascending order, from the smallest to the largest, until the desired skew is achieved. The default list includes:  
-`sky130_fd_sc_hd__clkbuf_1 sky130_fd_sc_hd__clkbuf_2 sky130_fd_sc_hd__clkbuf_4 sky130_fd_sc_hd__clkbuf_8`  
+The setup timing condition is defined by the equation:  
+**Θ < T - S**  
 
-The **target skew** is stored in **$::env(CTS_TARGET_SKEW)**.  
+Where:  
+- **Θ** represents the **combinational delay**, which consists of the **clock-to-Q delay** of the launch flip-flop and the **internal propagation delay** of all logic gates between the launch and capture flip-flops.  
+- **T** is the **clock period** or the **required time** for the data to settle.  
+- **S** is the **setup time**, which is the minimum time required for the signal to stabilize at the input of **Mux 2** before the clock transitions to 1. The delay caused by **Mux 1** contributes to the setup time.  
 
-From the STA results, it is evident that `sky130_fd_sc_hd__clkbuf_1` is the most frequently used buffer. However, modifying **$::env(CTS_CLK_BUFFER_LIST)** allows us to experiment with different buffers and observe their impact on STA and chip area.  
+---
 
-To modify **$::env(CTS_CLK_BUFFER_LIST)**, the **tcl lreplace** command can be used.  
+#### **Introduction to Clock Jitter and Setup Uncertainty**  
 
-By default, CTS uses the **CURRENT_DEF** environment variable, which refers to the DEF file from the last CTS run. However, since CTS should be executed using the placement DEF file, we must update **$::env(CURRENT_DEF)** to point to the placement DEF before running **run_cts**.  
+Clock signals are supplied by a **Phase-Locked Loop (PLL)**, which ideally delivers clock pulses at **0, T, 2T, etc.** However, due to inherent variations in the PLL, it is not always possible to generate a clock exactly at **T ns**. This deviation is known as **jitter**, which represents short-term fluctuations in the timing of clock transitions. These fluctuations can cause deviations from the expected timing of clock and data signals.  
 
-After implementing these changes, analyze the post-CTS STA results compared to the previous run. In this case, only `buf_2` was used instead of `buf_1`, leading to an improvement in the Worst Negative Slack (WNS) since larger clock buffers were applied.  
+To account for this variation, the setup timing equation is modified as:  
+**Θ < T - S - SU**  
+
+Where:  
+- **SU (Setup Uncertainty)** accounts for variations in the clock period due to **jitter**, which arises from non-idealities in the PLL.  
+
+By considering jitter and uncertainty, the timing analysis becomes more realistic and accurate in ensuring reliable circuit performance. 
