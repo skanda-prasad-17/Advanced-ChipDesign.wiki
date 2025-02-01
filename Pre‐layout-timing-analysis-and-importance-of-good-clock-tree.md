@@ -241,4 +241,105 @@ To account for this variation, the setup timing equation is modified as:
 Where:  
 - **SU (Setup Uncertainty)** accounts for variations in the clock period due to **jitter**, which arises from non-idealities in the PLL.  
 
-By considering jitter and uncertainty, the timing analysis becomes more realistic and accurate in ensuring reliable circuit performance. 
+By considering jitter and uncertainty, the timing analysis becomes more realistic and accurate in ensuring reliable circuit performance.  
+
+---
+
+### **Configuring OpenSTA for Post-Synthesis Timing Analysis**  
+
+#### **Single Corner vs. Multi-Corner Timing Analysis**  
+Timing analysis can be performed in two ways:  
+
+- **Single Corner Analysis:** Uses only the **LIB_TYPICAL** library, which is the same one applied during pre-layout (post-synthesis) analysis.  
+- **Multi-Corner Analysis:** Utilizes three libraries:  
+  - **LIB_SLOWEST** (for setup analysis under high temperature and low voltage conditions).  
+  - **LIB_FASTEST** (for hold analysis under low temperature and high voltage conditions).  
+  - **LIB_TYPICAL** (standard conditions).  
+
+For pre-layout analysis, a configuration file named **pre_sta.conf** is located in:  
+📂 `Desktop/Work/tools/openlane_working_dir/openlane/`  
+
+The **SDC (Synopsys Design Constraints) file**, which defines the constraints for timing analysis, is found at:  
+📂 `Desktop/Work/tools/openlane_working_dir/openlane/designs/picorv2a/src/`  
+📄 **my_base.src_** 
+
+#### **Essential Commands for Timing Analysis**  
+
+- **`create_clock`** – Defines a clock for a specific port and sets the time period.  
+- **`set_input_delay` & `set_output_delay`** – Specify delays for input and output signals relative to the clock. Input delay accounts for signals coming from an external block, while output delay considers the internal delay before signals reach external ports.  
+- **`set_max_fanout`** – Restricts the maximum fanout count for all output ports.  
+- **`set_driving_cell`** – Models an external driver for an input port.  
+- **`set_load`** – Assigns a capacitive load to output ports.  
+
+To execute the **Static Timing Analysis (STA):**  
+```bash
+sta pre_sta.conf
+```
+---
+
+### **Optimizing Synthesis to Reduce Setup Violations**  
+
+Negative slack often arises due to large delays, particularly from **high-fanout nets**. High fanout increases load capacitance, leading to longer delays.  
+
+To identify such nets, use:  
+```bash
+report_net -connections <net_name>
+```
+If a net has excessive fanout, we can reduce it in **OpenLane** by modifying the synthesis fanout constraint:  
+```bash
+::env(SYNTH_MAX_FANOUT) 4
+```
+After making this change, re-run synthesis:  
+```bash
+run_synthesis
+```
+This should help achieve the expected slack.
+
+---
+
+### **Basic Timing ECO (Engineering Change Order)**  
+
+If negative slack still persists, an alternative approach is **upsizing cells with high fanouts**.  
+
+- Since **load capacitance cannot be changed**, we increase the **size of the driver cell** to better handle the large capacitive load.  
+- This results in a **lower delay**, improving setup timing.  
+
+This process is done iteratively until the desired slack is achieved. This iterative improvement in timing is called **Timing ECO (Engineering Change Order).**
+
+## **Clock Tree Synthesis (CTS) with TritonCTS and Signal Integrity Considerations**  
+
+### **Clock Tree Routing & Buffering (H-Tree Algorithm)**  
+
+In digital designs, the **clock (CLK) signal** must reach various flip-flops at **precisely the same time** to ensure proper synchronization. However, in the initial setup, the clock signal can arrive at different times, causing **clock skew**.  
+
+Clock skew occurs due to:  
+- Differences in **wire lengths**.  
+- **Buffer delay variations**.  
+- Other **physical and environmental factors**.  
+
+Since an ideal clock tree should have **zero skew**, we optimize clock routing using the **H-Tree Algorithm**:  
+1. Determine the **source-to-endpoint distances**.  
+2. Identify a **midpoint** to start the clock distribution.  
+3. Create **divergent paths** by splitting the wire at calculated points.  
+4. Repeat the process until the clock reaches all flip-flops **simultaneously**.  
+
+**Result:** This structured approach minimizes skew and ensures clock signals propagate uniformly across the circuit.
+
+## **Crosstalk and Clock Net Shielding**  
+
+Clock nets play a critical role in chip performance, as the **clock tree must maintain minimal skew**. However, **crosstalk** can disrupt timing by introducing **noise, glitches, and timing errors**.  
+
+### **Crosstalk & Glitches**  
+- Crosstalk occurs when signals in one wire interfere with adjacent wires.  
+- A **strong coupling capacitance** between adjacent nets can cause:  
+  1. **Glitches** – Voltage dips on the affected net.  
+  2. **Delta Delays** – Timing variations due to interference.  
+
+### **Clock Net Shielding Solution**  
+To prevent interference, **shielding** is implemented:  
+- **VDD or VSS nets** are placed between critical clock signals and aggressor nets.  
+- Shielding **breaks the coupling capacitance**, preventing victim nets from switching unexpectedly.  
+
+**Impact:** This improves **signal integrity** and ensures reliable clock distribution.  
+  
+
