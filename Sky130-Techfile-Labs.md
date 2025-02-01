@@ -35,3 +35,10 @@ Then, we should type the comman `plot y vs time a` to plot the graph. The output
 
 ![image](https://github.com/user-attachments/assets/77586a45-ce62-41b2-8199-42932235af46)
 
+Let us change C3 to 2 and plot the grapgh again:
+
+![image](https://github.com/user-attachments/assets/dd1497e8-f5ed-4e70-a172-713039d5c1ef)
+
+
+
+
