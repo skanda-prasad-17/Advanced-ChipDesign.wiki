@@ -88,6 +88,35 @@ This is how the custom inverter layout will look in the Magic tool:
 ![image](https://github.com/user-attachments/assets/f4df995d-9f24-451f-ad60-ebc5780d2cfd)
 
 
+***
 
 
+### **Introduction to CMOS Layout and Fabrication Process**  
 
+The 16-mask CMOS fabrication process involves multiple steps, starting with the creation of active regions and progressing through well formation.  
+
+#### **Step 1: Selecting the Substrate**  
+The fabrication begins by choosing a suitable substrate, which serves as the foundation for the entire design. The most commonly used substrate is P-doped silicon, which is typically less doped than the wells that will be formed later.  
+
+#### **Step 2: Defining Active Regions**  
+To establish the transistor regions, isolation between different pockets must be ensured. This is achieved through the following process:  
+
+1. Grow a **40nm Silicon Dioxide** layer.  
+2. Deposit an **80nm Silicon Nitride** layer.  
+3. Apply a **photoresist layer** on top.  
+4. Place **Mask-1** over the photoresist, ensuring it covers areas that should remain intact, thereby protecting the active transistor regions.  
+5. Expose the structure to **UV light**, which removes unprotected photoresist.  
+6. Strip away the **mask-1 and photoresist layers** from the surface.  
+7. Heat the chip in a furnace to facilitate oxide growth in the exposed regions.  
+8. Remove the **Silicon Nitride (Si₃N₄) layer** using hot phosphoric acid, leaving behind only the P-substrate and SiO₂.  
+
+#### **Step 3: Forming N-Well and P-Well Regions**  
+The next stage involves creating N-well and P-well regions for PMOS and NMOS transistors, respectively:  
+
+1. Deposit a fresh **photoresist layer** to define the well regions.  
+2. Apply **Mask-2** to shield the N-well (PMOS region) while the P-well (NMOS region) is formed.  
+3. Similarly, use **Mask-3** to protect the P-well while creating the N-well.  
+4. Expose the wafer to **UV light**, which removes photoresist from the unprotected areas.  
+5. Place the chip in a furnace, allowing **boron (B)** to diffuse into the P-well and **phosphorus (P)** to diffuse into the N-well. This step, known as the **Twintub process**, ensures proper well formation.  
+
+This sequence of steps lays the foundation for CMOS fabrication, ensuring precise transistor isolation and well formation necessary for circuit operation.
