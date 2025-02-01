@@ -128,3 +128,15 @@ select cell 41096
 Press **Ctrl+Z** to zoom into the selected cell. The placement should now be visible, showing that the **custom inverter cell (sky130_myinverter)** has been successfully integrated.  
 
 To further inspect the placement, use the **expand command in tkcon**. This will display the cell’s **footprint**, illustrating how the **power and ground rails of sky130_vsdinv align with the power and ground rails of adjacent cells**.
+
+[Screenshots of lab]
+
+![image](https://github.com/user-attachments/assets/bc440de4-9a10-4285-b830-b4d1b309c955)
+[Changing the values of Variables]
+
+![image](https://github.com/user-attachments/assets/5fbf08ac-fbc0-490a-a6f0-6d789b510a56)
+[Running the synthesis]
+
+
+
+
