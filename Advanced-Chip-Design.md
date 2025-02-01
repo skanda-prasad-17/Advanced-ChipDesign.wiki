@@ -58,6 +58,101 @@ For digital ASIC design, there are 3 essential components required:
 During earlier times, the design of an IC was tightly integrated with manufacturing processes available within each company i.e. there was no standard way of designing the chip. This was only until Lynn Conway and Carver Mead envisioned to separate design from technology. They created a structures design methodology based on the λ-based design rules and published the first VLSI book "Introduction to VLSI System" which started the VLSI education.
 This methodology resulted in _**Pure Play Fabs**_ and _**Fabless**_ design companies. **The PDK became the interface between FAB and the designers.**
 
+Here is the restructured and refined version of your content:  
+
+---
+
+### **The Rise of Open-Source PDKs & The 130nm Misconception**  
+
+Until June 2020, **no open-source Process Design Kit (PDK) data** was available, making **open-source ASIC design infeasible**. However, this changed when **Google and SkyWater** introduced a **130nm open-source PDK**, enabling designers to work with **fully open-source** semiconductor fabrication tools.  
+
+There is a **widespread misconception** that **130nm technology** is outdated, especially with modern chips reaching the **angstrom** scale. However, this belief is **incorrect** due to two key reasons:  
+
+1️⃣ **Many applications do not require ultra-advanced nodes**, and **130nm provides sufficient performance** for those use cases.  
+2️⃣ **Fabrication at 130nm is significantly more cost-effective** compared to smaller nodes, making it ideal for cost-sensitive designs.  
+
+Moreover, **130nm chips are not slow**, as demonstrated by implementations from **Intel and OSU**, proving their capability in various applications.  
+
+---
+
+## **RTL to GDSII Flow: A Simplified Overview**  
+
+The **RTL-to-GDSII** flow (Register Transfer Level to Graphic Design System II) consists of multiple steps that transform a high-level **hardware description** into a **physical chip layout** ready for fabrication. The key stages are:  
+
+### **1️⃣ Synthesis**  
+- Transforms **Verilog** (or other HDLs) into a **gate-level netlist** using standard-cell libraries.  
+- Standard cells follow a **regular layout** and include multiple models such as **Electrical, HDL, and Spice views**.  
+
+### **2️⃣ Floor Planning**  
+- Determines the **optimal placement** of components to enhance performance, area utilization, and connectivity.  
+- The primary goals include:  
+   **Minimizing wire lengths** for better performance.  
+   **Reducing signal delays** for timing optimization.  
+   **Optimizing power distribution** across the chip.  
+   **Maximizing efficient chip area utilization**.  
+
+### **3️⃣ Power Planning**  
+- Ensures stable and **reliable power delivery** through a structured **Power Distribution Network (PDN)**.  
+- **Objectives of power planning:**  
+  🔹 **Minimize voltage drop & noise**.  
+  🔹 **Reduce resistances & capacitances** in the PDN.  
+  🔹 **Ensure uniform power delivery** across the design.  
+- **Power is delivered through VDD pads**, which are distributed across the chip using **parallel rectangular strips** to lower resistance.  
+
+### **4️⃣ Placement**  
+- Determines **where each component is positioned** on the chip.  
+- **Components include:**  
+  - **Standard cells** (logic gates, flip-flops).  
+  - **Macros** (larger pre-designed functional blocks).  
+  - **I/O Pads** (interfacing elements).  
+- **Two-step process:**  
+  - **Global Placement**: Roughly positions components.  
+  - **Detailed Placement**: Fine-tunes locations to align with design rules.  
+
+### **5️⃣ Clock Tree Synthesis (CTS)**  
+- Before routing begins, the **clock network is constructed** to ensure **synchronized timing** across all sequential elements.  
+- The goal is to **distribute the clock signal efficiently** while minimizing **clock skew and delay**.  
+
+### **6️⃣ Routing**  
+- Establishes **interconnections** between components using **various metal layers**.  
+- The **Sky130 PDK** supports **6 metal layers**, each with predefined **thickness, pitch, and material properties**.  
+
+### **7️⃣ Sign-Off Stage**  
+Before manufacturing, the design undergoes **final verification checks**:  
+**Design Rule Check (DRC)**  
+✔ Ensures compliance with **fabrication constraints** and eliminates potential layout defects.  
+
+**Layout vs. Schematic (LVS)**  
+✔ Compares the **physical layout** against the **original schematic** to detect discrepancies.  
+
+**Static Timing Analysis (STA)**  
+✔ Verifies that the design meets **setup & hold time constraints** and achieves the **desired clock frequency**.  
+
+---
+
+## **Introduction to OpenLANE & striVe SoCs**  
+
+### **OpenLANE: Open-Source ASIC Flow**  
+OpenLANE, developed by **efabless & Google**, is a **fully automated open-source digital ASIC design flow**. It integrates multiple tools, including:  
+✔ **OpenROAD** (physical design automation).  
+✔ **SPEF-Extractor** (parasitic extraction).  
+✔ **KLayout** (visualization & debugging).  
+✔ **Custom optimization scripts** for efficient exploration.  
+
+**Goal:** Generate a **clean GDSII file** (i.e., **no LVS, DRC, or timing violations**) with **zero human intervention**.  
+
+### **StriVe Chipset Family**  
+**striVe** is a series of **open-source SoCs** developed by **efabless**, designed for experimentation, research, and commercial applications using **OpenLANE and Sky130 PDK**.  
+
+---
+
+### **Key Takeaways**  
+ The **130nm process remains relevant**, offering **cost-effective fabrication** and **adequate performance** for many applications.  
+ The **RTL-to-GDSII flow** consists of **synthesis, placement, routing, power planning, verification, and sign-off**.  
+ **OpenLANE** simplifies **ASIC design automation**, ensuring a clean and optimized **GDSII output**.  
+ **StriVe SoCs** demonstrate the viability of **open-source chip design**.  
+
+
 
 
 
