@@ -73,5 +73,21 @@ A DC transfer analysis is used to determine \( V_m \). The voltage is swept from
 
 ![image](https://github.com/user-attachments/assets/30b17c09-d64d-4928-9e60-f8c9f71f16d6)
 
+### Stpes to clone Github Repository
+* Here, we will be importing the files from a github repository i.e. cloning to our Linux machine. We have to run the following command to import - `git clone LINK OF THE GITHUB REPOSITORY`. 
+[NOTE - This is being done to get the custom inverter layout]
+* After importing, we will be transferring the Sky130A tech file to the folder of the github repository which we have imported using the command `cp` followed by the path of the location.
+* Then, we can open the custom inverter layout using Magic tool.
+
+[Result after cloning the Github Repository]
+
+![image](https://github.com/user-attachments/assets/b46af13c-2162-4eea-906c-2177f1fad2a3)
+
+This is how the custom inverter layout will look in the Magic tool:
+
+![image](https://github.com/user-attachments/assets/f4df995d-9f24-451f-ad60-ebc5780d2cfd)
+
+
+
 
 
