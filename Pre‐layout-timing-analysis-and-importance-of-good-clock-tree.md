@@ -171,5 +171,38 @@ A **hold violation** occurs when data propagation is **too fast**, primarily inf
 In **hold analysis**, parameters like **clock period and setup uncertainty** are **irrelevant**, as both the **launch and capture flops receive the same clock edge**.
 
 
+***
+
+### **Lab Steps for Timing Analysis with Real Clocks Using OpenSTA**  
+
+The objective is to analyze the **clock tree** as described earlier. The following steps outline how to perform **timing analysis using real clocks**:  
+
+1. **Launch OpenROAD** by executing the `openroad` command.  
+   - **Note**: In OpenROAD, timing analysis follows a different approach. A **database (db) file** is first created using **LEF** and **DEF** files, which is later utilized for analysis.  
+
+2. **Generate the database (db) file** by running:  
+   ```bash
+   read_lef [path to merged.lef]
+   ```  
+
+3. **Load the DEF file from the CTS (Clock Tree Synthesis) stage**.  
+
+4. **Create the db file** by executing:  
+   ```bash
+   write_db pico_cts.db
+   ```  
+
+5. **Read the required files**:  
+   - **Load the db file**  
+   - **Import the Verilog files**  
+   - **Read the Liberty timing library**  
+   - **Load the SDC constraints**  
+
+6. **Set the propagated clock** to compute the actual **clock path delay** by using the command:  
+   ```bash
+   set_propagated_clock [all_clocks]
+   ```  
+
+7. **Finally, analyze the timing results**.
 
 
