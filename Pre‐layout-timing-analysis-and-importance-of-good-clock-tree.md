@@ -1,4 +1,4 @@
-### Timing Modeling Using Delay Tables  
+#Timing Modeling Using Delay Tables  
 
 #### Steps to Convert Grid Data into Track Data  
 
@@ -136,6 +136,39 @@ To further inspect the placement, use the **expand command in tkcon**. This will
 
 ![image](https://github.com/user-attachments/assets/5fbf08ac-fbc0-490a-a6f0-6d789b510a56)
 [Running the synthesis]
+
+
+***
+
+### **Timing Analysis with Real Clocks Using Open STA**  
+
+#### **Setup Timing Analysis with Real Clocks**  
+Once the **clock tree is constructed**, the **timing analysis** is performed on real clock signals.  
+
+- **delta1** represents the **clock network delay at the launch flop**.  
+- **delta2** corresponds to the **clock delay at the capture flop**.  
+
+For a design to function correctly at a given frequency, it must satisfy the **slack equation**:  
+
+\[
+\text{Slack} = \text{Data required time} - \text{Data arrival time}
+\]
+
+If this condition holds, the slack is either **zero or positive**. However, when violated, slack turns **negative**, which is undesirable.  
+
+---
+
+#### **Hold Timing Analysis with Real Clocks**  
+**Hold time** refers to the **duration for which a flip-flop (MUX2 model) must retain data before it can be transferred forward**. This is crucial to ensure stable data propagation.  
+
+Unlike **setup analysis**, which involves **two different rising clock edges**, **hold analysis** is conducted using the **same rising clock edge** for both the **launch and capture flops**.  
+
+A **hold violation** occurs when data propagation is **too fast**, primarily influenced by factors such as:  
+- **Combinational delay**  
+- **Clock buffer delays**  
+- **Hold time requirements**  
+
+In **hold analysis**, parameters like **clock period and setup uncertainty** are **irrelevant**, as both the **launch and capture flops receive the same clock edge**.
 
 
 
