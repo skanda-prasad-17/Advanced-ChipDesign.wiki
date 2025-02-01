@@ -18,3 +18,20 @@ After running, the reult will look like this:
 
 ![image](https://github.com/user-attachments/assets/e4a995ff-3ddc-4a63-a09e-d32fcb66721b)
 
+
+***
+
+
+The previous section presents the default SPICE deck file utilizing Sky130. To generate a transient response plot, we can now make modifications to this file. The final SPICE deck file is created by implementing the following edits using the code `vim _filename_`
+
+![Screenshot from 2025-02-01 15-35-37](https://github.com/user-attachments/assets/4ef2c429-db7d-4f8b-9269-4d669c2195a7)
+
+The changes can be made by pressing "i" key to enter into insert mode. After the changes, `:wq!` should be typed to save and exit.
+Then, we can run the NGSPICE using the command `ngspice _filename_` which will give the following oitput:
+
+![Screenshot from 2025-02-01 15-36-04](https://github.com/user-attachments/assets/0532db01-463a-4411-bc22-e2a148fa73ee)
+
+Then, we should type the comman `plot y vs time a` to plot the graph. The output will be the following screen:
+
+![image](https://github.com/user-attachments/assets/77586a45-ce62-41b2-8199-42932235af46)
+
