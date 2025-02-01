@@ -69,3 +69,62 @@ Observing **level 2**, we notice that both buffers have **identical delay values
 - **Slew rate** represents the **rate of change of the clock signal's voltage over time**.  
 - **Latency** is the **overall delay experienced by the clock signal** as it propagates through the circuit.
 
+
+***
+
+### **Configuring Synthesis Settings to Optimize Slack and Integrate VSDINV**  
+
+From the previous analysis, the current synthesis results indicate the following:  
+- **Total negative slack (TNS) = -711.59**  
+- **Worst negative slack (WNS) = -23.89**  
+- **Chip area for module picorv32a = 147712.9184**  
+
+To enhance timing performance, the next step involves making the synthesis more **timing-driven** using the following adjustments:  
+
+1. **Analyze and modify synthesis strategy along with timing-related variables:**  
+   - Setting **SYNTH_STRATEGY to delay 0** ensures the tool prioritizes delay optimization.  
+   - The **index can be set to 0, 1, 2, or 3**, where **3 offers the best timing optimization** at the expense of increased area.  
+   - Enabling **SYNTH_BUFFERING (set to 1)** ensures buffers are added to high-fanout cells to reduce **wire delay**.  
+   - Activating **SYNTH_SIZING (set to 1)** allows automatic **cell resizing** (upsizing or downsizing) based on timing requirements.  
+   - The **SYNTH_DRIVING_CELL** parameter specifies the **driving cell for input ports**, ensuring sufficient **drive strength for high fan-out** scenarios.  
+
+Once these modifications are made, **synthesis is rerun**, leading to the following results:  
+- **TNS = 0**  
+- **WNS = 0**  
+- **Chip area for module picorv32a = 209181.872**  
+
+At this stage, the floorplan and placement steps can be executed.  
+
+### **Floorplan and Placement Execution**  
+If any **macro placement errors** arise, a temporary solution is to comment out **basic_macro_placement** in the **OpenLane/scripts/tcl_commands/floorplan.tcl** file. Since no macro is being introduced, this step is acceptable.  
+
+Next, the following **commands can be executed sequentially** to proceed with placement:  
+
+```bash
+init_floorplan
+place_io
+global_placement_or
+detailed_placement
+tap_decap_or
+detailed_placement
+```
+
+Once placement is complete, a **DEF file** is generated at:  
+**runs/[date]/results/placement/picorv32a.placement.def**  
+
+### **Verifying the Placement of sky130_vsdinv Cell**  
+To confirm that the **custom inverter cell (sky130_vsdinv)** has been placed correctly, search for its instance in the **DEF file** using:  
+
+```bash
+cat picorv32a.placement.def | grep sky130_vsdinv
+```
+
+A list of instances will be displayed. Select any one instance (e.g., **41096**) and run the following command in **tkcon**:  
+
+```sh
+select cell 41096
+```
+
+Press **Ctrl+Z** to zoom into the selected cell. The placement should now be visible, showing that the **custom inverter cell (sky130_myinverter)** has been successfully integrated.  
+
+To further inspect the placement, use the **expand command in tkcon**. This will display the cell’s **footprint**, illustrating how the **power and ground rails of sky130_vsdinv align with the power and ground rails of adjacent cells**.
