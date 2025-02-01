@@ -1,1 +1,0 @@
-This is a part of the **Chip Design for High School** organized by IIIT Banglore, Samsung and the VSD-IAT team. This course gives an introduction to all the technical aspects of the chip design process. 
