@@ -1,1 +1,1 @@
-ddd
+This is a part of the "Chip Design for High School" course organized by Samsung India, IIIT Banglore and VSD-IAT. This course is an introduction to processes of a chip design.
