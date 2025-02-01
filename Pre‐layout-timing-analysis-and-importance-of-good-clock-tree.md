@@ -137,6 +137,9 @@ To further inspect the placement, use the **expand command in tkcon**. This will
 ![image](https://github.com/user-attachments/assets/5fbf08ac-fbc0-490a-a6f0-6d789b510a56)
 [Running the synthesis]
 
+![image](https://github.com/user-attachments/assets/d5c5ba5d-2904-4277-b4f0-04adf97d67bf)
+
+
 
 ***
 
