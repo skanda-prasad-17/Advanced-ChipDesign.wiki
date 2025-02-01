@@ -209,3 +209,27 @@ The objective is to analyze the **clock tree** as described earlier. The followi
 7. **Finally, analyze the timing results**.
 
 
+***
+
+Here’s a rephrased version of your content with varied sentence structure while preserving the original meaning:  
+
+---
+
+### **Lab Steps to Execute OpenSTA with Correct Timing Libraries and CTS Assignment**  
+
+TritonCTS is designed to optimize based on a single corner, whereas the previously included libraries used for timing analysis consider both minimum and maximum corners. This approach is not entirely accurate, so it is necessary to exit OpenROAD and re-enter, ensuring that timing analysis is conducted only for the typical corner.  
+
+**Note:** During CTS construction, buffers are inserted to meet skew requirements. These buffers are selected from the **CTS_CLK_BUFFER_LIST**, which can be adjusted as needed.  
+
+When TritonCTS generates the clock tree, it attempts to use each buffer specified in **$::env(CTS_CLK_BUFFER_LIST)** in ascending order, from the smallest to the largest, until the desired skew is achieved. The default list includes:  
+`sky130_fd_sc_hd__clkbuf_1 sky130_fd_sc_hd__clkbuf_2 sky130_fd_sc_hd__clkbuf_4 sky130_fd_sc_hd__clkbuf_8`  
+
+The **target skew** is stored in **$::env(CTS_TARGET_SKEW)**.  
+
+From the STA results, it is evident that `sky130_fd_sc_hd__clkbuf_1` is the most frequently used buffer. However, modifying **$::env(CTS_CLK_BUFFER_LIST)** allows us to experiment with different buffers and observe their impact on STA and chip area.  
+
+To modify **$::env(CTS_CLK_BUFFER_LIST)**, the **tcl lreplace** command can be used.  
+
+By default, CTS uses the **CURRENT_DEF** environment variable, which refers to the DEF file from the last CTS run. However, since CTS should be executed using the placement DEF file, we must update **$::env(CURRENT_DEF)** to point to the placement DEF before running **run_cts**.  
+
+After implementing these changes, analyze the post-CTS STA results compared to the previous run. In this case, only `buf_2` was used instead of `buf_1`, leading to an improvement in the Worst Negative Slack (WNS) since larger clock buffers were applied.  
